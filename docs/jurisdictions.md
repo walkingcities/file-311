@@ -1,6 +1,6 @@
 # Jurisdictions
 
-Palo Alto, Redwood City, and Menlo Park are the places this repo files. A photo outside that city is refused. Another jurisdiction is a new folder under `skills/`, using the same photo, GPS, and preview-before-send flow. A row that is not Done is not built.
+Palo Alto, Redwood City, Menlo Park, and San Mateo are the places this repo files. A photo outside that city is refused. Another jurisdiction is a new folder under `skills/`, using the same photo, GPS, and preview-before-send flow. A row that is not Done is not built.
 
 Palo Alto's request-type list and photo runs are `docs/palo-alto/catalog.md` and `docs/palo-alto/runs.md`. The next city gets the same pair, `docs/<city>/catalog.md` and `docs/<city>/runs.md`. This file stays the list of every jurisdiction.
 
@@ -63,7 +63,7 @@ Sunnyvale's old Dynamics form, with pole number and pole type, is retired. Stree
 | Redwood City | Accela PublicStuff, branded myRWC. Client `226`. Space `29066`. | City page and app. | JSON API at `https://vc0.publicstuff.com`. Catalog is in `skills/redwood-city/catalog.json`. | Done | | |
 | San Bruno | Accela, branded San Bruno Responds | Web and app `com.accela.san_bruno_ca`. The city FAQ sends freeway issues to Caltrans and Caltrain property to (800) 660-4287. | Same publisher as Palo Alto. Client id not captured. SeeClickFix returned no types. | Medium | | |
 | San Carlos | Not confirmed | SeeClickFix returned no types. | | Not confirmed | | |
-| San Mateo | Catalis Request311, branded My San Mateo | Web portal and app, launched May 6, 2026. Street lights, graffiti, potholes. Account is optional. Email updates still go out without one. | No public API found. | High | | |
+| San Mateo | Catalis Request311, branded My San Mateo | Web portal and app, launched May 6, 2026. Street lights, graffiti, potholes. Account is optional. Email updates still go out without one. | Resident HTTP endpoints. [Catalog](san-mateo/catalog.md) and [verification](san-mateo/runs.md). | Done | | |
 | South San Francisco | SeeClickFix, South San Francisco | Types include Streetlight, Pothole, Signals, and Sidewalk/Curb Gutter. | API v2. 22 types at `37.6547, -122.4077`. | Low | | |
 | Woodside | Not confirmed | SeeClickFix returned no types. The lead is the town contact page. | | Not confirmed | | |
 

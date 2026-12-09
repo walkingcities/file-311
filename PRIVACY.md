@@ -1,6 +1,6 @@
 # Privacy policy
 
-Walking Cities publishes File 311. This policy describes what the Palo Alto, Redwood City, and Menlo Park skills do with personal data on your computer. They run there. Walking Cities does not receive or store that data.
+Walking Cities publishes File 311. This policy describes what the Palo Alto, Redwood City, Menlo Park, and San Mateo skills do with personal data on your computer. They run there. Walking Cities does not receive or store that data.
 
 Effective November 5, 2026.
 
@@ -8,7 +8,7 @@ Effective November 5, 2026.
 
 You choose the photo. The skill reads the GPS coordinates stored in that camera file. It does not ask the operating system for your location.
 
-It sends those coordinates to Esri ArcGIS at `geocode.arcgis.com` and receives a street address, city, ZIP code, and cross street.
+The Palo Alto, Redwood City, and Menlo Park skills send those coordinates to Esri ArcGIS at `geocode.arcgis.com` and receives a street address, city, ZIP code, and cross street.
 
 When you sign in, you provide the email, password, name, and phone number on your PaloAlto311 or myRWC account. The password is used for that sign-in and is not written to disk. The skill saves the email, name, phone number, and the API key returned by the city service. Palo Alto and Redwood City use separate account files.
 
@@ -46,8 +46,8 @@ Walking Cities keeps none of this data. The city keeps a submitted report under 
 
 ## Your controls
 
-Nothing is sent to the city until you agree.
+Report creation and attachment uploads require your confirmation. San Mateo sends the selected type and location to `sanmateoca.qscend.com` during preparation. If you choose signed-in filing, that service receives your credentials. After confirmation it receives the approved answers, contact and notification preferences, and attachments. Private copies of the attachments, the preview, and any receipt remain under `~/.config/sanmateo311/<draft-id>/` until you delete that directory. Credentials and session cookies stay in memory.
 
-Delete the account file for that city to sign out. Delete the preview file to drop a draft. Omit the photo and the skill stops.
+Delete the account file for that city to sign out. Delete the preview file to drop a draft. San Mateo also accepts a typed address or pin.
 
 Questions go to [GitHub Issues](https://github.com/walkingcities/file-311/issues).

@@ -1,0 +1,435 @@
+{
+  "captured": "2026-12-08",
+  "types": [
+    {
+      "id": 489,
+      "name": "Appeals",
+      "group": ""
+    },
+    {
+      "id": 488,
+      "name": "Campaign Signs",
+      "group": ""
+    },
+    {
+      "id": 487,
+      "name": "City Council / Public Comment",
+      "group": ""
+    },
+    {
+      "id": 305,
+      "name": "CSS Customer Support",
+      "group": ""
+    },
+    {
+      "id": 351,
+      "name": "Accessibility Issue",
+      "group": "Curb or Sidewalk"
+    },
+    {
+      "id": 711,
+      "name": "Damaged Curb/Gutter",
+      "group": "Curb or Sidewalk"
+    },
+    {
+      "id": 357,
+      "name": "Sidewalk Trip Hazard",
+      "group": "Curb or Sidewalk"
+    },
+    {
+      "id": 358,
+      "name": "Tree Grate Issue",
+      "group": "Curb or Sidewalk"
+    },
+    {
+      "id": 335,
+      "name": "Debris (Traffic Hazard)",
+      "group": "Debris or Dumping"
+    },
+    {
+      "id": 336,
+      "name": "Illegal Dumping in Public Right of Way",
+      "group": "Debris or Dumping"
+    },
+    {
+      "id": 469,
+      "name": "Trash on Private Property",
+      "group": "Debris or Dumping"
+    },
+    {
+      "id": 5927,
+      "name": "Food Vendors/Street Vendors",
+      "group": ""
+    },
+    {
+      "id": 472,
+      "name": "General Inquiry",
+      "group": ""
+    },
+    {
+      "id": 740,
+      "name": "Graffiti on Private Property",
+      "group": "Graffiti"
+    },
+    {
+      "id": 324,
+      "name": "Graffiti on Public Property",
+      "group": "Graffiti"
+    },
+    {
+      "id": 325,
+      "name": "Hazardous Waste",
+      "group": ""
+    },
+    {
+      "id": 461,
+      "name": "Illegal Rent Increase",
+      "group": ""
+    },
+    {
+      "id": 543,
+      "name": "San Mateo Library Suggestion and Comment Form",
+      "group": "Library"
+    },
+    {
+      "id": 304,
+      "name": "San Mateo Public Library Event Proposal",
+      "group": "Library"
+    },
+    {
+      "id": 302,
+      "name": "San Mateo Public Library Home Delivery",
+      "group": "Library"
+    },
+    {
+      "id": 303,
+      "name": "San Mateo Public Library Request a Class or Group Visit",
+      "group": "Library"
+    },
+    {
+      "id": 337,
+      "name": "Monthly Downtown Parking Permits",
+      "group": "Parking"
+    },
+    {
+      "id": 618,
+      "name": "New Blue Residential On-Street Accessible Parking Space",
+      "group": "Parking"
+    },
+    {
+      "id": 321,
+      "name": "Parking Meter Malfunction",
+      "group": "Parking"
+    },
+    {
+      "id": 322,
+      "name": "Residential Parking Permit General Questions",
+      "group": "Parking"
+    },
+    {
+      "id": 616,
+      "name": "Residential Parking Permit Program Requests",
+      "group": "Parking"
+    },
+    {
+      "id": 407,
+      "name": "Damaged Picnic Tables or Benches",
+      "group": "Parks and Playgrounds"
+    },
+    {
+      "id": 408,
+      "name": "Dog Park Maintenance",
+      "group": "Parks and Playgrounds"
+    },
+    {
+      "id": 409,
+      "name": "Fence or Gate Repair",
+      "group": "Parks and Playgrounds"
+    },
+    {
+      "id": 410,
+      "name": "Field Closures",
+      "group": "Parks and Playgrounds"
+    },
+    {
+      "id": 411,
+      "name": "Field Lighting Problems",
+      "group": "Parks and Playgrounds"
+    },
+    {
+      "id": 412,
+      "name": "Field or Court Surface Repair (turf, court cracks, etc.)",
+      "group": "Parks and Playgrounds"
+    },
+    {
+      "id": 413,
+      "name": "Flooded Trail or Field",
+      "group": "Parks and Playgrounds"
+    },
+    {
+      "id": 414,
+      "name": "Irrigation Issues (broken sprinklers, water leaks)",
+      "group": "Parks and Playgrounds"
+    },
+    {
+      "id": 415,
+      "name": "Lighting Issues (e.g., broken lights in parks or along trails)",
+      "group": "Parks and Playgrounds"
+    },
+    {
+      "id": 1115,
+      "name": "Memorial Bench Interest Form",
+      "group": "Parks and Playgrounds"
+    },
+    {
+      "id": 416,
+      "name": "Overgrown Grass, Weeds, or Landscaping",
+      "group": "Parks and Playgrounds"
+    },
+    {
+      "id": 417,
+      "name": "Pest Control (bees, wasps, rodents, etc.)",
+      "group": "Parks and Playgrounds"
+    },
+    {
+      "id": 418,
+      "name": "Playground Equipment and Maintenance Issues",
+      "group": "Parks and Playgrounds"
+    },
+    {
+      "id": 419,
+      "name": "Restroom Cleaning or Repairs",
+      "group": "Parks and Playgrounds"
+    },
+    {
+      "id": 420,
+      "name": "Trail or Path Maintenance",
+      "group": "Parks and Playgrounds"
+    },
+    {
+      "id": 421,
+      "name": "Trash in Park or Playground",
+      "group": "Parks and Playgrounds"
+    },
+    {
+      "id": 422,
+      "name": "Wildlife Sightings or Concerns",
+      "group": "Parks and Playgrounds"
+    },
+    {
+      "id": 306,
+      "name": "Construction Complaints",
+      "group": "Private Property Complaints - Code Enforcement"
+    },
+    {
+      "id": 308,
+      "name": "Private Property Complaints",
+      "group": "Private Property Complaints - Code Enforcement"
+    },
+    {
+      "id": 741,
+      "name": "Substandard Housing",
+      "group": "Private Property Complaints - Code Enforcement"
+    },
+    {
+      "id": 486,
+      "name": "Public Records Request",
+      "group": ""
+    },
+    {
+      "id": 339,
+      "name": "Knocked Down Signal or Pole",
+      "group": "Signs and Poles"
+    },
+    {
+      "id": 344,
+      "name": "Sign Repair",
+      "group": "Signs and Poles"
+    },
+    {
+      "id": 424,
+      "name": "Special Event Inquiry (City Sponsored Event)",
+      "group": "Special Events"
+    },
+    {
+      "id": 425,
+      "name": "Special Event Permit Inquiry (External Sponsor)",
+      "group": "Special Events"
+    },
+    {
+      "id": 345,
+      "name": "Flooding",
+      "group": "Storm/Sewer"
+    },
+    {
+      "id": 346,
+      "name": "Manhole Issue",
+      "group": "Storm/Sewer"
+    },
+    {
+      "id": 347,
+      "name": "Sewer Backup",
+      "group": "Storm/Sewer"
+    },
+    {
+      "id": 348,
+      "name": "Sewer Odor",
+      "group": "Storm/Sewer"
+    },
+    {
+      "id": 349,
+      "name": "Sewer Overflow",
+      "group": "Storm/Sewer"
+    },
+    {
+      "id": 350,
+      "name": "Storm Drain Issue",
+      "group": "Storm/Sewer"
+    },
+    {
+      "id": 352,
+      "name": "Faded Street Markings / Legends",
+      "group": "Streets"
+    },
+    {
+      "id": 353,
+      "name": "Ponding",
+      "group": "Streets"
+    },
+    {
+      "id": 354,
+      "name": "Pothole",
+      "group": "Streets"
+    },
+    {
+      "id": 355,
+      "name": "Sinkhole",
+      "group": "Streets"
+    },
+    {
+      "id": 356,
+      "name": "Street Sweeping",
+      "group": "Streets"
+    },
+    {
+      "id": 359,
+      "name": "Faded Curb Marking",
+      "group": "Striping and Marking"
+    },
+    {
+      "id": 360,
+      "name": "Crosswalk Request",
+      "group": "Traffic Engineering"
+    },
+    {
+      "id": 361,
+      "name": "Intersection Safety Concern",
+      "group": "Traffic Engineering"
+    },
+    {
+      "id": 363,
+      "name": "New Sign Request (Not Stop Signs)",
+      "group": "Traffic Engineering"
+    },
+    {
+      "id": 364,
+      "name": "New Stop Sign Request",
+      "group": "Traffic Engineering"
+    },
+    {
+      "id": 365,
+      "name": "Speeding Concern",
+      "group": "Traffic Engineering"
+    },
+    {
+      "id": 366,
+      "name": "Traffic Signal Timing",
+      "group": "Traffic Engineering"
+    },
+    {
+      "id": 367,
+      "name": "Paint Streetlight Pole",
+      "group": "Traffic Signals and Lighting"
+    },
+    {
+      "id": 368,
+      "name": "Poor Street Lighting",
+      "group": "Traffic Signals and Lighting"
+    },
+    {
+      "id": 369,
+      "name": "Shield Streetlight",
+      "group": "Traffic Signals and Lighting"
+    },
+    {
+      "id": 370,
+      "name": "Street Light Repair",
+      "group": "Traffic Signals and Lighting"
+    },
+    {
+      "id": 371,
+      "name": "Traffic Signal Problem",
+      "group": "Traffic Signals and Lighting"
+    },
+    {
+      "id": 373,
+      "name": "Bike Racks",
+      "group": "Transportation Planning"
+    },
+    {
+      "id": 374,
+      "name": "Curb Marking Request",
+      "group": "Transportation Planning"
+    },
+    {
+      "id": 375,
+      "name": "Temporary No Parking Permit",
+      "group": "Transportation Planning"
+    },
+    {
+      "id": 463,
+      "name": "Illegal Tree Removal on Private Property",
+      "group": "Trees and Vegetation"
+    },
+    {
+      "id": 681,
+      "name": "Overgrown Vegetation on Private Property",
+      "group": "Trees and Vegetation"
+    },
+    {
+      "id": 378,
+      "name": "Tree Hazard or Fall Risk on Private Property",
+      "group": "Trees and Vegetation"
+    },
+    {
+      "id": 468,
+      "name": "Tree Hazard or Fall Risk on Public Property",
+      "group": "Trees and Vegetation"
+    },
+    {
+      "id": 381,
+      "name": "Tree Maintenance - City Park or Street Tree",
+      "group": "Trees and Vegetation"
+    },
+    {
+      "id": 376,
+      "name": "Weed Abatement on Public Property",
+      "group": "Trees and Vegetation"
+    },
+    {
+      "id": 714,
+      "name": "Unregistered Business",
+      "group": ""
+    },
+    {
+      "id": 427,
+      "name": "Vacation House Check Request Form",
+      "group": ""
+    },
+    {
+      "id": 428,
+      "name": "Vehicle Abatement",
+      "group": ""
+    }
+  ]
+}

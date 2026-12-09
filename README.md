@@ -2,9 +2,9 @@
 
 File a city 311 report from a photo.
 
-This repo files three cities: Palo Alto, Redwood City, and Menlo Park. Install it once, drop a photo into Cursor or Claude Code, and say what is wrong. The agent prepares the report. Nothing is sent until you agree.
+This repo files four cities: Palo Alto, Redwood City, Menlo Park, and San Mateo. Install it once, drop a photo into Cursor or Claude Code, and say what is wrong. The agent prepares the report. Filing requires your confirmation.
 
-Each skill files reports only inside its city. Palo Alto uses PaloAlto311. Redwood City uses myRWC. Menlo Park uses ACT Menlo Park.
+Each skill files reports only inside its city. Palo Alto uses PaloAlto311. Redwood City uses myRWC. Menlo Park uses ACT Menlo Park. San Mateo uses My San Mateo.
 
 Other places are listed in [docs/jurisdictions.md](docs/jurisdictions.md), with the system each one uses and how hard it is to add. We are looking for volunteers to help add skills for different cities/jurisdictions. Claim a row by putting your GitHub name and an ETA in that file, then open a pull request for the skill. 
 
@@ -60,19 +60,21 @@ To install only Palo Alto, name both the city skill and the library it imports:
 npx skills@latest add walkingcities/file-311 --skill palo-alto --skill file-311-common -g -a cursor -a claude-code -a codex -y
 ```
 
-Copy the folders yourself when Node is an extra requirement for a Python script. Copy `skills/file-311-common/`, `skills/palo-alto/`, `skills/redwood-city/`, and `skills/menlo-park/` into the same skills directory:
+Copy the folders yourself when Node is an extra requirement for a Python script. Copy `skills/file-311-common/`, `skills/palo-alto/`, `skills/redwood-city/`, `skills/menlo-park/`, and `skills/san-mateo/` into the same skills directory:
 
 - Cursor: `~/.cursor/skills/`
 - Claude Code: `~/.claude/skills/`
 - Codex: `~/.agents/skills/`
 
+For San Mateo alone, install `--skill san-mateo --skill file-311-common`. My San Mateo accepts a photo, typed address, or map pin and supports guest filing. See the [San Mateo skill](skills/san-mateo/SKILL.md), [catalog](docs/san-mateo/catalog.md), and [verification record](docs/san-mateo/runs.md).
+
 ## Use it
 
-Drop the original photo into the chat. It must be the camera file, with location saved. On iPhone, Camera needs Precise Location. A screenshot or a re-saved image has no GPS, and the skill stops and asks for the original.
+Drop the original photo into the chat. It must be the camera file, with location saved. On iPhone, Camera needs Precise Location. When a photo has no GPS, provide the original or, for San Mateo, specify the location.
 
 Say what is wrong, such as a street light that is out. The agent prepares a preview: request type, address, cross street, description, and the custom fields. It says which fields are public. A Palo Alto street light publishes the photo and the location. Name and phone are staff-only. A Redwood City report is private, including a street light. The photo and the location are still sent to the city.
 
-Nothing is sent until you agree. The agent then prints the request id and the city request URL.
+Filing requires your confirmation. The agent then prints the request id and the city request URL.
 
 The city form means picking a category, typing the address, and filling the fields. Here that is a dropped photo and a confirmation. Palo Alto asks for up to 5 business days on a street light. The street-light desk is (650) 496-6916 on workdays. A power outage is a different report, (650) 496-6914. Redwood City's street-light confirmation says Public Works will update within 3 business days. The city publishes (650) 780-7464 for street problems.
 
